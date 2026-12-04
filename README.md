@@ -206,4 +206,4 @@ GitHub Actions automatically executes the following checks on pushes and pull re
 
 ## Author
 
-Julian Osorio
+Julian Osorio Giraldo

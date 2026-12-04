@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#airflow
+airflow/config/simple_auth_manager_passwords.json
